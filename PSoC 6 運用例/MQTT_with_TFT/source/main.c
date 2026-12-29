@@ -144,16 +144,6 @@ int main()
     result = cyhal_gpio_init(CYBSP_LED_RGB_BLUE, CYHAL_GPIO_DIR_OUTPUT,
                              CYHAL_GPIO_DRIVE_STRONG, CYBSP_LED_STATE_ON);
 
-    // 大便，別看
-#if 0
-    while(1){
-    	if (CY_RSLT_SUCCESS == cyhal_uart_getc(&cy_retarget_io_uart_obj, &read_data, 10000))
-    	{
-    		cyhal_gpio_write(CYBSP_LED_RGB_BLUE, CYBSP_LED_STATE_OFF);
-    		printf("%c\r\n", read_data);
-    	}
-    }
-#endif
 
 #if 1
 //    xTaskCreate(uart_receive_task, "uart task", 1024, NULL, 3, NULL);
