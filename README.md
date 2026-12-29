@@ -4,6 +4,10 @@
 
 本專案展示了如何在 PSoC 62S2-43012 平台上使用 FreeRTOS 實現 UART 中斷、MQTT 客戶端和 TFT 顯示的任務。此範例適合對 PSoC 6 系列 MCU 和 FreeRTOS 有興趣的開發者參考學習。
 
+[example](https://youtu.be/LPTAP8HsZ3o?si=XFBY-BVi7mE6Q38P)
+
+[類似專案](https://github.com/10809104/arduino-UNO-R4-WIFI)
+
 ## 功能特性
 
 - **UART 中斷處理**：實現 UART 的中斷接收與發送功能，提高通信效率。
